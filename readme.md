@@ -26,7 +26,7 @@ pip install torch opencv-python mediapipe numpy matplotlib tqdm
 
 ### 1\. Prepare the Dataset
 
-1.  **Download:** Obtain the data from the **WLASL Processed Kaggle Dataset**.
+1.  **Download:** Obtain the data from the [**WLASL Processed Kaggle Dataset**](https://www.kaggle.com/datasets/risangbaskoro/wlasl-processed).
 
 2.  **Unzip & Place:** Unzip the downloaded files and place them inside the `datasets/` folder.
 
